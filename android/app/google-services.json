@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "141170824553",
+    "project_id": "diagnosify-3caa0",
+    "storage_bucket": "diagnosify-3caa0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141170824553:android:44492b41471220b86259f8",
+        "android_client_info": {
+          "package_name": "com.example.diagnosify"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "141170824553-6674918u1t8pn0868ger8hu95hmur061.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.diagnosify",
+            "certificate_hash": "106e1dd813c9c78978023efca054afb9f6b70ff3"
+          }
+        },
+        {
+          "client_id": "141170824553-fs0ncqnvhhsj4o9mvgr464ci9giqb9tu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgtSEynrhrU-bnVHJ8s-TOjn84eKJ_PUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "141170824553-fs0ncqnvhhsj4o9mvgr464ci9giqb9tu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "141170824553-uivi3aqou98lajrg0dplc5f1nkj38eeo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.diagnosify"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
